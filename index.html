@@ -1,0 +1,18 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A Little World of Happiness</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Playfair+Display:wght@600&family=Quicksand:wght@500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body>
+<div id="petals" aria-hidden="true"></div>
+<div id="player"><button id="toggle" aria-label="Play or pause music">▶</button><input id="vol" type="range" min="0" max="1" step=".05" value=".5" aria-label="Volume"></div>
+<section class="screen" id="lock"><div class="card"><div class="bow">🎀</div><h1>A Special Surprise Is Waiting For You!</h1><p>Enter your date of birth</p>
+<form id="dob"><input name="date" inputmode="numeric" placeholder="Date" aria-label="Date" maxlength="2" required><input name="month" inputmode="numeric" placeholder="Month" aria-label="Month (number)" maxlength="2" required><input name="year" inputmode="numeric" placeholder="Year" aria-label="Year" maxlength="4" required><button class="btn">Unlock My Surprise 🎀</button></form><p id="oops" role="alert"></p></div></section>
+<section class="screen" id="welcome" hidden><div class="card"><div class="envelope bob">💌</div><h1>Hey Little Princess!</h1><p>Today is all about YOU!</p><button class="btn" id="go">Let's Celebrate!</button></div></section>
+<main hidden>
+<section id="hero"><h1>Happy Birthday, Beautiful!</h1><figure class="frame"></figure><p class="hand" data-text="message"></p></section>
+<section><h2>Our favourite snapshots</h2><div id="gallery"></div></section>
+<section><h2>Our Little Memories</h2><div id="timeline"></div></section>
+<section><h2>A secret letter for you</h2><button id="envelope" aria-label="Open the letter"><span class="flap"></span><span class="seal">🎀</span></button><div id="paper" class="hand" hidden></div></section>
+<section><h2>Make a wish</h2><div class="cake"><div class="candles"></div><div class="tier a"></div><div class="tier b"></div></div><p id="wish" class="hand"></p></section>
+<section><h2>One little gift</h2><button id="gift" aria-label="Open the gift"><span class="lid">🎀</span><span class="box"></span></button><p id="note" class="hand" aria-live="polite">Tap to open</p></section>
+<section><div id="collage"></div><h2>You Will Always Be My Little Princess!</h2><p class="hand">Lots of Love, Your Brother ❤️</p></section>
+</main>
+<dialog id="viewer"><button class="x" aria-label="Close">✕</button><button class="p" aria-label="Previous">‹</button><figure></figure><button class="n" aria-label="Next">›</button></dialog>
+<script src="config.js"></script><script src="script.js"></script></body></html>
